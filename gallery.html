@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View photo galleries of Vigil Kerala Foundation's community programs, youth workshops, sports activities, environmental planting drives, and senior citizen assistance projects in Kerala.">
+    <meta name="keywords" content="Vigil Kerala NGO gallery, Environmental awareness photos, Sports activities NGO Kerala, Women empowerment classes images">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Photo Gallery | Vigil Kerala Foundation">
+    <meta property="og:description" content="Witness the impact of Vigil Kerala Foundation across different focus areas through our visual collection.">
+    <meta property="og:image" content="images/logo.png">
+
+    <title>Photo Gallery | Vigil Kerala Foundation</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Custom Style CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo-container" id="nav-brand-link">
+                <img src="images/logo.png" alt="Vigil Kerala Foundation Logo" id="nav-logo">
+                <span class="brand-name" id="nav-brand-text">Vigil Kerala</span>
+            </a>
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="index.html" class="nav-link" id="nav-home">Home</a></li>
+                <li><a href="about.html" class="nav-link" id="nav-about">About Us</a></li>
+                <li><a href="gallery.html" class="nav-link active" id="nav-gallery">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link" id="nav-contact">Contact Us</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Banner -->
+    <header class="page-banner" style="background-image: url('images/hero.jpg');" id="gallery-banner">
+        <div class="container">
+            <h1 class="fade-in" id="gallery-banner-title">Our Impact Gallery</h1>
+            <div class="breadcrumb fade-in delay-1" id="gallery-breadcrumb">
+                <a href="index.html">Home</a> &nbsp;/&nbsp; <span>Gallery</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gallery Container Grid Section -->
+    <main>
+        <section class="section-padding" id="gallery-section-root">
+            <div class="container">
+                <!-- Javascript will inject categories and image grids here dynamically -->
+                <div id="gallery-container" class="gallery-container">
+                    <!-- Loading placeholder -->
+                    <div style="text-align: center; padding: 3rem; color: var(--text-muted);" id="gallery-loading-placeholder">
+                        <i class="fas fa-spinner fa-spin fa-2x"></i>
+                        <p style="margin-top: 1rem;">Loading gallery content...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Component -->
+    <footer class="footer" id="main-footer">
+        <div class="container">
+            <div class="footer-top" id="footer-links-grid">
+                <div class="footer-about" id="footer-about-info">
+                    <div class="footer-logo-wrapper">
+                        <img src="images/logo.png" alt="Vigil Kerala Foundation Logo" id="footer-logo">
+                        <span class="footer-brand">Vigil Kerala Foundation</span>
+                    </div>
+                    <p>Empowering marginalized sections of society, fostering environmental awareness, and promoting sustainable development since 2005.</p>
+                </div>
+                <div id="footer-quick-links">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links-list">
+                        <li class="footer-link-item"><a href="index.html">Home</a></li>
+                        <li class="footer-link-item"><a href="about.html">About Us</a></li>
+                        <li class="footer-link-item"><a href="gallery.html">Gallery</a></li>
+                        <li class="footer-link-item"><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div id="footer-focus-links">
+                    <h4 class="footer-title">Focus Areas</h4>
+                    <ul class="footer-links-list">
+                        <li class="footer-link-item"><a href="index.html#focus-areas">Social Upliftment</a></li>
+                        <li class="footer-link-item"><a href="index.html#focus-areas">Youth & Children</a></li>
+                        <li class="footer-link-item"><a href="index.html#focus-areas">Environmental Education</a></li>
+                        <li class="footer-link-item"><a href="index.html#focus-areas">Welfare Programs</a></li>
+                    </ul>
+                </div>
+                <div id="footer-contact-details">
+                    <h4 class="footer-title">Contact Info</h4>
+                    <ul class="footer-contact-list">
+                        <li class="footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Vigil Kerala Foundation, Trivandrum, Kerala, India</span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+91 94470 00000</span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@vigilkeralafoundation.org</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" id="footer-bottom-bar">
+                <p class="footer-copyright" id="footer-copy-text">&copy; 2026 Vigil Kerala Foundation. All Rights Reserved. Designed by Antigravity.</p>
+                <div class="footer-socials" id="footer-social-icons">
+                    <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>
