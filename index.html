@@ -10,13 +10,14 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Vigil Kerala Foundation - Empowering Communities">
     <meta property="og:description" content="Working towards social upliftment, environmental education, and youth empowerment in Kerala.">
-    <meta property="og:image" content="images/logo.png">
+    <meta property="og:image" content="images/logo.jpeg">
 
     <title>Vigil Kerala Foundation | Home</title>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Font Awesome CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -30,8 +31,8 @@
     <nav class="navbar" id="navbar">
         <div class="container">
             <a href="index.html" class="logo-container" id="nav-brand-link">
-                <img src="images/logo.png" alt="Vigil Kerala Foundation Logo" id="nav-logo">
-                <span class="brand-name" id="nav-brand-text">Vigil Kerala</span>
+                <img src="images/logo.jpeg" alt="Vigil Kerala Foundation Logo" id="nav-logo">
+                <span class="brand-name" id="nav-brand-text">Vigil Kerala Foundation</span>
             </a>
             <ul class="nav-links" id="nav-menu">
                 <li><a href="index.html" class="nav-link active" id="nav-home">Home</a></li>
@@ -84,7 +85,7 @@
                         </div>
                     </div>
                     <div class="mission-visual fade-in delay-2" id="about-summary-right">
-                        <img src="images/gallery/Environmental Awareness/1.jpg" alt="Vigil Kerala community tree planting session" id="about-summary-img">
+                        <img src="images/gallery/world-environment-day/cover.jpg" alt="Vigil Kerala community tree planting session" id="about-summary-img">
                     </div>
                 </div>
             </div>
@@ -137,6 +138,21 @@
                 </div>
             </div>
         </section>
+
+        <!-- Home Page Gallery Preview Section -->
+        <section class="section-padding bg-alt" id="home-gallery-section">
+            <div class="container">
+                <div class="section-title-wrapper" id="home-gallery-title">
+                    <h2>Latest Programs & Activities</h2>
+                    <p class="section-lead">Explore our recent community programs, awareness drives, and press coverages across Kerala.</p>
+                </div>
+                <!-- Dynamic Preview Container -->
+                <div id="home-gallery-preview" class="program-cards-grid"></div>
+                <div class="text-center" style="margin-top: 3rem;">
+                    <a href="gallery.html" class="btn btn-primary"><i class="fas fa-images"></i> View All Programs</a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <!-- Footer Component -->
@@ -145,7 +161,7 @@
             <div class="footer-top" id="footer-links-grid">
                 <div class="footer-about" id="footer-about-info">
                     <div class="footer-logo-wrapper">
-                        <img src="images/logo.png" alt="Vigil Kerala Foundation Logo" id="footer-logo">
+                        <img src="images/logo.jpeg" alt="Vigil Kerala Foundation Logo" id="footer-logo">
                         <span class="footer-brand">Vigil Kerala Foundation</span>
                     </div>
                     <p>Empowering marginalized sections of society, fostering environmental awareness, and promoting sustainable development since 2005.</p>
@@ -173,11 +189,11 @@
                     <ul class="footer-contact-list">
                         <li class="footer-contact-item">
                             <i class="fas fa-map-marker-alt"></i>
-                            <span>Vigil Kerala Foundation, Trivandrum, Kerala, India</span>
+                            <span>Chairman, Vigil Kerala Foundation, Chelannur P.O., Kozhikode - 673616, Kerala</span>
                         </li>
                         <li class="footer-contact-item">
                             <i class="fas fa-phone-alt"></i>
-                            <span>+91 94470 00000</span>
+                            <span>+91 94960 57409 / +91 82813 98151</span>
                         </li>
                         <li class="footer-contact-item">
                             <i class="fas fa-envelope"></i>
@@ -187,7 +203,7 @@
                 </div>
             </div>
             <div class="footer-bottom" id="footer-bottom-bar">
-                <p class="footer-copyright" id="footer-copy-text">&copy; 2026 Vigil Kerala Foundation. All Rights Reserved. Designed by Antigravity.</p>
+                <p class="footer-copyright" id="footer-copy-text">&copy; 2026 Vigil Kerala Foundation. All Rights Reserved.</p>
                 <div class="footer-socials" id="footer-social-icons">
                     <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                     <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
@@ -200,5 +216,6 @@
 
     <!-- Scripts -->
     <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
 </body>
 </html>
